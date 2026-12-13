@@ -52,7 +52,7 @@ RUN set -ex \
     nmap-nping \
     nmap-scripts \
     openssl \
-    postgresql15-client \
+    postgresql19-client \
     py3-pip \
     py3-setuptools \
     scapy \
