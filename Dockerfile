@@ -7,7 +7,7 @@ RUN apt-get update && apt-get install -y \
 
 RUN /tmp/fetch_binaries.sh
 
-FROM alpine:3.23.3
+FROM alpine:3.25.0
 
 RUN set -ex \
     && echo "http://dl-cdn.alpinelinux.org/alpine/edge/main" >> /etc/apk/repositories \
@@ -52,7 +52,7 @@ RUN set -ex \
     nmap-nping \
     nmap-scripts \
     openssl \
-    postgresql15-client \
+    postgresql19-client \
     py3-pip \
     py3-setuptools \
     scapy \
